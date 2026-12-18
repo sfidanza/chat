@@ -6,7 +6,7 @@
   "dependencies": {
     "mongodb": "7.10.1",
     "redis": "6.4.0",
-    "ws": "8.23.3"
+    "ws": "8.23.4"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
